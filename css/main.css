@@ -1,0 +1,171 @@
+/* Alternative Box Model */
+
+* {
+  box-sizing: border-box;
+}
+
+/* General Styles */
+
+body {
+  font-family: "Noto Sans Display", Arial, sans-serif;
+  font-size: 1.125rem;
+  margin: auto;
+  background-color: yellowgreen;
+  padding: 2rem;
+}
+
+/* Wrapper Style */
+
+#wrapper {
+  width: 90%;
+  border: 5px solid black;
+  margin: auto;
+  padding: 1.5rem;
+  background-color: antiquewhite;
+}
+
+/* Heading Styles */
+header {
+  /* Flex Container 1 */
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h1 {
+  text-align: center;
+  color: black;
+  background-color: gold;
+  width: auto;
+  border: 3px solid black;
+  margin: 1.25rem 0;
+  box-shadow: 6px 6px 6px gray;
+  text-shadow: 2px 2px 5px gray;
+  border-radius: 25%;
+  font-size: 2rem;
+  padding: 0.5rem;
+}
+
+h2 {
+  text-align: center;
+  font-size: 2.25rem;
+  color: gold;
+  text-shadow: 2px 2px 5px gray;
+}
+
+h3 {
+  font-size: 1.75rem;
+  color: gold;
+}
+
+/* Paragraph Styles */
+
+p {
+  line-height: 1.5rem;
+}
+
+em,
+strong {
+  color: orange;
+}
+
+/* Link Styles */
+
+a {
+  font-size: 1.25rem;
+  text-decoration: none;
+  color: gold;
+}
+
+a:hover {
+  color: orangered;
+}
+
+/* Image Style */
+
+img {
+  margin: auto;
+  display: block;
+  padding: 4px;
+  background-color: black;
+}
+
+/* List Style */
+
+ul {
+  /* Flex Container 2 */
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: stretch;
+  gap: 2rem;
+  padding-left: 0rem;
+}
+
+/* Footer Style */
+footer {
+  text-align: center;
+}
+
+/* Form Styles */
+form {
+  border: 2px solid darkgray;
+  padding: 1rem;
+  background-color: blanchedalmond;
+  color: orange;
+}
+
+form > div {
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+input,
+textarea {
+  display: block;
+  width: 100%;
+  padding: 0.375rem 0.75rem;
+  border-radius: 0.25rem;
+  font-size: 100%;
+  border: none;
+}
+
+input[type="checkbox"] {
+  display: inline-block;
+  width: 1rem;
+  height: 1rem;
+}
+
+input[type="number"] {
+  width: 15%;
+}
+
+textarea {
+  font-family: inherit;
+}
+
+#form-checkbox > label {
+  display: inline-block;
+}
+
+form > button {
+  background-color: orangered;
+  color: ghostwhite;
+  border: none;
+  padding: 0.375rem 2rem;
+  border-radius: 0.25rem;
+  font-size: 100%;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: gold;
+}
